@@ -1,0 +1,15 @@
+.app { display: flex; height: 100vh; font-family: sans-serif; }
+.sidebar { width: 250px; background: #f4f4f4; padding: 20px; border-right: 1px solid #ddd; }
+.main { flex: 1; padding: 40px; }
+.board-link { 
+  padding: 10px; margin: 5px 0; cursor: pointer; border-radius: 5px; background: white; border: 1px solid #eee;
+}
+.board-link:hover { background: #e0e0e0; }
+.login-box { 
+  height: 100vh; display: flex; align-items: center; justify-content: center; background: #282c34; 
+}
+.login-box input { padding: 15px; width: 300px; border-radius: 5px; border: none; font-size: 16px; }
+button { padding: 8px 15px; background: #007bff; color: white; border: none; border-radius: 5px; cursor: pointer; margin-left: 10px; }
+button:hover { background: #0056b3; }
+ul { list-style: none; padding: 0; }
+li { padding: 10px; border-bottom: 1px solid #eee; }
